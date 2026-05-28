@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sena's Portfolio | 経営×Web技術</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">SENA <span>PORTFOLIO</span></a>
+            <nav class="nav-links">
+                <a href="#about"><span class="nav-num">01</span> ABOUT</a>
+                <a href="#interests"><span class="nav-num">02</span> INTERESTS</a>
+                <a href="#projects"><span class="nav-num">03</span> PROJECTS</a>
+                <a href="#contact"><span class="nav-num">04</span> CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-flex">
+            <div class="hero-text animate-up">
+                <p class="hero-sub">SENA PORTFOLIO SITE</p>
+                <h1>Management <br>& Web Technology</h1>
+                <p class="hero-desc">大学での学び、関心のある分野、そして大好きなゲームについて発信するポートフォリオサイトです。</p>
+            </div>
+            <div class="hero-image-area animate-up" style="animation-delay: 0.2s;">
+                <img src="profile.jpg" alt="Sena" class="profile-img" onerror="this.src='https://via.placeholder.com/260/0a2540/ffffff?text=SENA'">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">01</span>
+                <h2 class="section-title">About Me <span class="ja-title">私について</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-meta">
+                    <p class="meta-item"><span class="label">NAME</span> せな / Sena</p>
+                    <p class="meta-item"><span class="label">UNIVERSITY</span> 宮崎の大学 経営学部</p>
+                    <p class="meta-item"><span class="label">GRADUATION</span> 2027年卒業見込み</p>
+                </div>
+                <div class="about-detail">
+                    <p>大学では経営学の基礎や戦略を学びつつ、Web技術を中心に個人でも勉強を進めています。</p>
+                    <p>趣味はゲームです。物事を論理的に組み立てることや、ユーザーが快適に使える画面設計（フロントエンド開発）に関心があります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interests" class="section border-top">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">02</span>
+                <h2 class="section-title">Interests & Skills <span class="ja-title">関心・スキル</span></h2>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-num">01</div>
+                    <h3>HTML / CSS</h3>
+                    <p>標準的なマークアップと、レスポンシブデザイン（スマホ対応）を勉強中です。このサイトも自分でコーディングしました。</p>
+                </div>
+                <div class="card">
+                    <div class="card-num">02</div>
+                    <h3>Python / データ分析</h3>
+                    <p>大学の講義で基礎を学びました。簡単なスクレイピングや、統計データの可視化に興味があります。</p>
+                </div>
+                <div class="card">
+                    <div class="card-num">03</div>
+                    <h3>UI/UX デザイン</h3>
+                    <p>使う人が迷わない、シンプルで美しい画面設計に関心があります。Figmaの使い方も練習中です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section border-top">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2 class="section-title">Projects <span class="ja-title">取り組み・成果物</span></h2>
+            </div>
+            <div class="grid-projects">
+                
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="project1.jpg" alt="Portfolio Site" class="project-img" onerror="this.src='https://via.placeholder.com/500x300/0a2540/ffffff?text=Portfolio+Site'">
+                    </div>
+                    <div class="project-content">
+                        <h3>ポートフォリオサイト</h3>
+                        <p>GitHub Pagesを利用して公開した自己紹介サイトです。SUMCO社のクリーンで精密なデザインを参考に、美しい余白と細線で構築しました。</p>
+                        <a href="#" class="arrow-link">View Project <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="project2.jpg" alt="Coming Soon" class="project-img" onerror="this.src='https://via.placeholder.com/500x300/f4f6f8/a0aec0?text=Developing...'">
+                    </div>
+                    <div class="project-content">
+                        <h3>大学の課題成果物</h3>
+                        <p>講義で制作した簡単な計算ツールやレポートなど。今後、経営分析のデータや制作したアプリをここにストックしていきます。</p>
+                        <span class="badge">Developing</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section border-top bg-dark-blue">
+        <div class="container text-center">
+            <div class="section-header center">
+                <span class="section-num white">04</span>
+                <h2 class="section-title white">Contact <span class="ja-title white">お問い合わせ</span></h2>
+            </div>
+            <p class="contact-desc">お気軽に以下のリンクからご連絡ください。</p>
+            <div class="contact-links">
+                <a href="mailto:your-email@example.com" class="sumco-btn">Emailを送る</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p class="footer-logo">SENA PORTFOLIO</p>
+            <p class="copyright">&copy; 2026 Sena. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
